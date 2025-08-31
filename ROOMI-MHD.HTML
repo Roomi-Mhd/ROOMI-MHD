@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About Me — N.P. Mohamed Roomi</title>
+  <style>
+    :root{
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#0f766e;
+      --accent-2:#065f46;
+      --radius:12px;
+      --maxw:900px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:#0f172a}
+    .container{max-width:var(--maxw);margin:40px auto;padding:24px}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:0 6px 18px rgba(2,6,23,0.06);padding:28px}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{
+      width:86px;
+      height:86px;
+      border-radius:50%; /* Circular avatar */
+      background-color:#fff;
+      overflow:hidden;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:26px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+    .avatar img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+    h1{margin:0;font-size:22px}
+    p.lead{margin:8px 0 18px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px}
+    @media(min-width:760px){.grid{grid-template-columns:1fr 320px}}
+    section{padding:14px;border-radius:10px}
+    .section-title{font-weight:700;margin:0 0 8px}
+    .small{color:var(--muted);font-size:14px}
+    .list{margin:8px 0 0;padding:0;list-style:none}
+    .list li{padding:6px 0;border-bottom:1px dashed #eef2f7}
+    .chip{display:inline-block;background:#eefaf6;color:var(--accent-2);padding:6px 10px;border-radius:999px;font-weight:600;font-size:13px;margin:6px 6px 0 0}
+    .cta{display:inline-block;margin-top:12px;padding:8px 14px;background:var(--accent);color:#fff;border-radius:10px;text-decoration:none}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    /* accessibility focus */
+    a:focus{outline:3px solid rgba(6,95,70,0.18);outline-offset:3px}
+    a:hover{opacity:0.9}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="avatar">
+          <img src="my image.jpg" alt="N.P. Mohamed Roomi">
+        </div>
+        <div>
+          <h1>N.P. Mohamed Roomi</h1>
+          <p class="lead">BA (Hons) ICT student • Researcher on sustainable tourism & ICT • Web & project management enthusiast</p>
+          <p class="small">Ampara District, Eastern Province, Sri Lanka</p>
+        </div>
+      </header>
+
+      <div class="grid" style="margin-top:18px">
+        <main>
+          <section aria-labelledby="about-title">
+            <h2 id="about-title" class="section-title">About Me</h2>
+            <p>I grew up in a rural village surrounded by the sea, agricultural lands, rivers, and ponds. This environment fostered a deep connection to nature, agriculture, and community life.</p>
+          </section>
+
+          <section aria-labelledby="education-title">
+            <h3 id="education-title" class="section-title">Education Journey</h3>
+            <p class="small">A.K. Al Abzan Vidyalaya (Grades 1–5) • A.K. Al Ishraq Maha Vidyalaya (Grades 6–13)</p>
+            <p>I completed my Advanced Level studies in the Arts stream (Agricultural Technology, Islam, Geography) and was later selected for higher education at the <strong>South Eastern University of Sri Lanka — Faculty of Arts & Culture</strong>. I am currently enrolled in the <strong>BA (Hons) Special Degree in ICT</strong>.</p>
+          </section>
+
+          <section aria-labelledby="experience-title">
+            <h3 id="experience-title" class="section-title">Work Experience</h3>
+            <p class="small">Trainee Student — People’s Bank (Oct 2022 – Oct 2023)</p>
+            <p>During my traineeship, I gained practical experience in banking operations, customer service, and financial technology. This role sparked my interest in ICT and digital solutions.</p>
+          </section>
+
+          <section aria-labelledby="certs-title">
+            <h3 id="certs-title" class="section-title">Certificates</h3>
+            <p class="small">Professional courses conducted by the <strong>University of Moratuwa</strong>:</p>
+            <ul class="list">
+              <li>Web Design for Beginners</li>
+              <li>Front-End Web Development</li>
+              <li>Foundations of Project Management</li>
+              <li>Project Scope &amp; Schedule Management</li>
+              <li>Agile Project Management in ICT Projects</li>
+              <li>Project Communication &amp; Stakeholder Management</li>
+            </ul>
+            <p class="small" style="margin-top:8px">These courses have strengthened my web development skills and given me a solid foundation in project planning, agile practices, and stakeholder engagement.</p>
+          </section>
+
+          <section aria-labelledby="achieve-title">
+            <h3 id="achieve-title" class="section-title">Achievements &amp; Personal Development</h3>
+            <ul class="list">
+              <li>Participated in a Graphic Design Competition organized by <em>Great Minds – College of Higher Education</em>.</li>
+              <li>Completed certificate courses in <strong>Personality Development</strong> and <strong>Self-Awareness</strong>, improving confidence and interpersonal skills.</li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="research-title">
+            <h3 id="research-title" class="section-title">Research Interests</h3>
+            <p>I have written research articles on tourism development in Pottuvil and Arugam Bay, focusing on how tourism can contribute to regional growth and sustainability.</p>
+            <p><strong>Current project:</strong> "The Role of Tourism and Information Technology in Regional Development: A Case Study of Pottuvil and Arugam Bay, Sri Lanka."</p>
+            <div style="margin-top:8px">
+              <span class="chip">Sustainable Tourism</span>
+              <span class="chip">ICT in Tourism</span>
+              <span class="chip">Regional Development</span>
+            </div>
+          </section>
+
+          <section aria-labelledby="skills-title">
+            <h3 id="skills-title" class="section-title">Skills</h3>
+            <p class="small">Hard &amp; Soft Skills</p>
+            <ul class="list">
+              <li>Web design & front-end development basics</li>
+              <li>Project planning, Agile methodologies</li>
+              <li>Communication, leadership, teamwork</li>
+              <li>Problem-solving & SWOT self-analysis</li>
+              <li>English — improving proficiency in speaking, writing, and reading</li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="vision-title">
+            <h3 id="vision-title" class="section-title">Vision</h3>
+            <p>My vision is to gain knowledge across multiple fields, contribute to research and innovation, and build a successful career in ICT. I believe that hard work, lifelong learning, and adaptability to new technologies are keys to a better future.</p>
+          </section>
+        </main>
+
+        <aside>
+          <section style="background:#fbfdff" aria-labelledby="contact-title">
+            <h4 id="contact-title" class="section-title">Contact</h4>
+            <p class="small"><strong>Name:</strong> N.P. Mohamed Roomi</p>
+            <p class="small"><strong>Email:</strong> <a href="mailto:roominagoor@mail.com">roominagoor@mail.com</a></p>
+            <p class="small"><strong>Address:</strong> Kudakalli Road, Pasaradichenai, Pottuvil 19, Sri Lanka</p>
+            <p class="small"><strong>District:</strong> Ampara District</p>
+          </section>
+
+          <section style="margin-top:12px;background:#fffef8;padding:14px;border-radius:10px" aria-labelledby="summary-title">
+            <h4 id="summary-title" class="section-title">Quick Summary</h4>
+            <p class="small">BA (Hons) ICT student • Researcher on tourism & ICT • Web design & project management skills • From Ampara District</p>
+          </section>
+        </aside>
+      </div>
+
+      <footer>
+        <p>Last updated: August 2025 • Content prepared by N.P. Mohamed Roomi</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
